@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <span>Netflix</span>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+        </ul>
+    </nav>
+    <img src="./imagens/netflix.webp" alt="Conteúdos da Netflix" id="inicio">
+    <section id="hero">
+        <h1>Filmes, séries e muito mais. Sem limites.</h1>
+        <p>Assista onde quiser. Cancele quando quiser. Planos acessíveis para toda a família.</p>
+        <a href="#planos" class="btn">Ver planos</a>
+    </section>
+    <section id="beneficios" class="section-beneficios">
+        <div class="beneficios">
+            <h1>Benefícios</h1>
+            <ul>
+                <li>Acesso ilimitado a filmes e séries;</li>
+                <li>Assista em celular, tablet, TV e computador;</li>
+                <li>Baixe conteúdos para assistir offline;</li>
+                <li>Crie perfis personalizados;</li>
+                <li>Recomendações baseadas no seu gosto;</li>
+                <li>Planos para uma, duas ou quatro telas simultâneas.</li>
+            </ul>
+        </div>
+        <div class="cadastro">
+            <h1>Cadastre-se</h1>
+            <form>
+                <label for="name">Nome: </label>
+                <input type="text" name="name" id="name">
+                <label for="email">Email: </label>
+                <input type="email" name="email" id="email" required>
+                <label for="senha">Senha: </label>
+                <input type="password" name="senha" id="senha" required>
+                <label for="senha_confirm">Confirmar senha: </label>
+                <input type="password" name="senha_confirm" id="senha_confirm" required>
+                <button type="submit" class="btn">Criar conta</button>
+            </form>
+        </div>
+    </section>
+    <section id="planos" class="section-planos">
+        <h1>Planos</h1>
+        <div class="cards">
+            <div class="card">
+                <table>
+                    <h2>Básico</h2>
+                    <tr>
+                        <th>Telas</th>
+                        <th>Resolução</th>
+                        <th>Preço</th>
+                    </tr>
+                    <tr>
+                        <td>1 tela</td>
+                        <td>HD</td>
+                        <td>R$ 19,90</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="card">
+                <table>
+                    <h2>Padrão</h2>
+                    <tr>
+                        <th>Telas</th>
+                        <th>Resolução</th>
+                        <th>Preço</th>
+                    </tr>
+                    <tr>
+                        <td>2 telas</td>
+                        <td>Full HD</td>
+                        <td>R$ 29,90</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="card">
+                <table>
+                    <h2>Premium</h2>
+                    <tr>
+                        <th>Telas</th>
+                        <th>Resolução</th>
+                        <th>Preço</th>
+                    </tr>
+                    <tr>
+                        <td>4 telas</td>
+                        <td>Ultra HD / 4K</td>
+                        <td>R$ 39,90</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+    <section id="catalogo">
+        <h1>Catálogo</h1>
+        <div class="catalogo">
+            <img src="./imagens/bridgerton.jpg" alt="Bridgerton">
+            <img src="./imagens/dark.jpg" alt="Dark">
+            <img src="./imagens/la casa de papel.jpg" alt="La Casa de Papel">
+            <img src="./imagens/one piece.jpg" alt="One Piece">
+            <img src="./imagens/round 6.jpg" alt="Round 6">
+            <img src="./imagens/stranger things.jpg" alt="Stranger Things">
+        </div>
+    </section>
+    <footer>
+        <div class="footer">
+        <a href="#">Central de Ajuda</a>
+        <a href="#">Termos de Uso</a>
+        <a href="#">Privacidade</a>
+        <a href="#">Contato</a>
+        </div>
+        <p>© 2026 Netflix Landing Page - Trabalho de Web (Alice Aquino). Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

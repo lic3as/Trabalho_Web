@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #090909;
+    font-family: "Roboto", sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 2rem;
+    padding-block: 1rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2rem;
+    color: #E50914;
+    background-color: #090909;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+
+    & ul{
+        list-style: none;
+        display: flex;
+        gap: 2rem;
+        cursor: pointer;
+    }
+
+    & a{
+        text-decoration: none;
+        font-size: 1.5rem;
+        color: #fffefe;
+    }
+
+    & a:hover{
+        color: #E50914;
+    }
+}  
+
+#inicio{
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+}
+
+#hero{
+    color: #fffefe;
+    padding: 2rem;
+    text-align: center;
+
+    & p {
+        font-size: 1.2rem;
+        padding-bottom: 2rem;
+        font-weight: 400;
+    }
+}
+
+h1{ 
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 4rem;
+    color: #E50914;
+}
+
+.btn{
+    background-color: #E50914;
+    color: #fffefe;
+    padding-block: 0.8rem;
+    padding-inline: 1.5rem;
+    border-radius: 0.25rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover{
+    background-color: #fffefe;
+    color: #090909;
+}
+
+.section-beneficios{
+    padding: 2rem;
+    background-color: #191919;
+    color: #fffefe;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16rem;
+    margin-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.section-beneficios ul li{
+    font-size: 1.2rem;
+    margin-left: 1.5rem;
+    list-style-type: square;
+}
+
+.cadastro form{
+    display: flex;
+    flex-direction: column;
+}
+
+.cadastro label{
+    font-size: 1.2rem;
+    margin-bottom: 0.25rem;
+}
+
+.cadastro input{
+    font-size: 1.2rem;
+    margin-bottom: 0.25rem;
+    padding: 0.2rem;
+}
+
+.cadastro button{
+    margin-top: 1rem;
+}
+
+.section-planos{
+    color: #fffefe;
+    padding: 2rem;
+
+    & h1{
+        text-align: center;
+    }
+}
+
+.cards{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 24rem;
+    height: 12rem;
+    border: 4px solid #191919;
+    border-radius: 0.25rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+
+    & h2{
+        font-size: 2rem;
+        font-weight: 600;
+    }
+}
+
+table{
+    font-size: 1.2rem;
+    margin-left: 1.5rem;
+    border-collpse: separate;
+    border-spacing: 1.2rem;
+}
+
+#catalogo{
+    background-color: #191919;
+    padding-inline: 2rem;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+#catalogo h1{
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.catalogo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    justify-items: center;
+}
+
+.catalogo img{
+    width: 14rem;
+    height: 24rem;
+}
+
+footer{
+    color: #fffefe;
+    padding: 2rem;
+}
+
+footer a{
+    text-decoration: none;
+    cursor: pointer;
+    color: #fffefe;
+}
+
+footer a:hover{
+    color: #E50914;
+}
+
+footer p{
+    font-size: 0.75rem;
+    text-align: center;
+    padding: 2rem;
+}
+
+.footer{
+    display: flex;
+    flex-diretion: column;
+    justify-content: center;
+    gap: 10rem;
+}
